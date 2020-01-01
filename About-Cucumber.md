@@ -19,4 +19,8 @@ Dis Advantages:
 2) can't supoorts new browsers
 
 
+Cucumber having mainly 3 FIles
+1)Feature FIle
+2)Step Definaion File
+3)Test Runner FIle
 
